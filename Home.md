@@ -2,4 +2,4 @@
 
 **まとめてファイル検索**
 
-```find ./ -type f -print | xargs grep 'hoge'```
+```find ./ -name '*2023-05*' -type f -print | xargs grep 'ERROR'```
